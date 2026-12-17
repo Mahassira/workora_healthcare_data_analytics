@@ -20,7 +20,7 @@ This repository contains practical projects completed as part of the Workora Hea
 [Open Task 1 files](./)
 
 ### Upcoming tasks
-Tasks 2–7 will be added as separate folders when the corresponding assignments are received and completed.
+Tasks 3–7 will be added as separate folders when the corresponding assignments are received and completed.
 
 ## Author
 Mohammed Hamdi Abu Hassira
