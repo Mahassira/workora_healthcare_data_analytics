@@ -1,0 +1,58 @@
+SuspectedDrug,Reaction,SeriousReports,PairReports,SeverityRatio,SeriousPercent,HighRisk,DeathOrLifeThreatening
+Carbamazepine,Stevens-Johnson syndrome,9,9,1.0,100.0,True,False
+Empagliflozin,Diabetic ketoacidosis,5,5,1.0,100.0,True,False
+Metformin,Lactic acidosis,4,4,1.0,100.0,True,False
+Ceftriaxone,Anaphylactic reaction,3,3,1.0,100.0,True,True
+Daprexa,Diabetic ketoacidosis,2,2,1.0,100.0,True,True
+Amoxicillin-clavulanate,Cholestatic hepatitis,1,1,1.0,100.0,True,True
+Enalapril,Angioedema,1,1,1.0,100.0,True,False
+Enalapril,Pancreatitis acute,1,1,1.0,100.0,True,False
+Warfarin,Haemorrhage,17,19,0.8947368421052632,89.47368421052632,True,True
+Daprexa,Pancreatitis acute,5,6,0.8333333333333334,83.33333333333334,True,False
+Diclofenac,Gastrointestinal haemorrhage,7,9,0.7777777777777778,77.77777777777779,True,False
+Diclofenac,Acute kidney injury,9,12,0.75,75.0,True,False
+Sertraline,Hyponatraemia,3,4,0.75,75.0,True,False
+Enalapril,Hyperkalaemia,7,10,0.7,70.0,True,False
+Carbamazepine,Hyponatraemia,4,6,0.6666666666666666,66.66666666666666,True,False
+Atorvastatin,Pancreatitis acute,2,3,0.6666666666666666,66.66666666666666,True,False
+Isoniazid,Drug-induced liver injury,10,17,0.5882352941176471,58.82352941176471,True,True
+Losartan,Hyperkalaemia,6,12,0.5,50.0,True,True
+Azithromycin,Dizziness,1,2,0.5,50.0,True,False
+Azithromycin,Somnolence,1,2,0.5,50.0,True,False
+Enalapril,Abdominal pain,1,2,0.5,50.0,True,False
+Phenytoin,Pruritus,1,2,0.5,50.0,True,False
+Ciprofloxacin,Tendon rupture,3,7,0.42857142857142855,42.857142857142854,True,False
+Ciprofloxacin,Dizziness,2,6,0.3333333333333333,33.33333333333333,True,False
+Amlodipine,Insomnia,1,3,0.3333333333333333,33.33333333333333,True,True
+Empagliflozin,Insomnia,1,3,0.3333333333333333,33.33333333333333,True,False
+Enalapril,Fatigue,1,3,0.3333333333333333,33.33333333333333,True,False
+Losartan,Abdominal pain,1,3,0.3333333333333333,33.33333333333333,True,True
+Enalapril,Hypotension,2,8,0.25,25.0,True,True
+Amlodipine,Pruritus,1,4,0.25,25.0,True,False
+Enalapril,Nausea,1,4,0.25,25.0,True,False
+Glimepiride,Pruritus,1,4,0.25,25.0,True,True
+Isoniazid,Insomnia,1,4,0.25,25.0,True,False
+Losartan,Insomnia,1,4,0.25,25.0,True,False
+Losartan,Nausea,1,4,0.25,25.0,True,False
+Phenytoin,Insomnia,1,4,0.25,25.0,True,False
+Carbamazepine,Headache,2,9,0.2222222222222222,22.22222222222222,True,True
+Glimepiride,Hypoglycaemia,13,61,0.21311475409836064,21.311475409836063,True,True
+Warfarin,Epistaxis,3,15,0.2,20.0,True,True
+Atorvastatin,Pruritus,1,5,0.2,20.0,True,False
+Ceftriaxone,Dizziness,1,5,0.2,20.0,True,True
+Daprexa,Dizziness,1,5,0.2,20.0,True,False
+Diclofenac,Pruritus,1,5,0.2,20.0,True,False
+Enalapril,Rash,1,5,0.2,20.0,True,False
+Pantoprazole,Hypomagnesaemia,1,5,0.2,20.0,True,False
+Amlodipine,Palpitations,3,17,0.17647058823529413,17.647058823529413,True,False
+Paracetamol,Headache,1,7,0.14285714285714285,14.285714285714285,True,True
+Enalapril,Dizziness,2,16,0.125,12.5,True,True
+Glimepiride,Rash,1,8,0.125,12.5,True,True
+Pantoprazole,Diarrhoea,4,38,0.10526315789473684,10.526315789473683,True,True
+Losartan,Dizziness,4,43,0.09302325581395349,9.30232558139535,True,True
+Ciprofloxacin,Diarrhoea,1,13,0.07692307692307693,7.6923076923076925,True,True
+Sertraline,Insomnia,2,27,0.07407407407407407,7.4074074074074066,True,True
+Amoxicillin-clavulanate,Rash,3,51,0.058823529411764705,5.88235294117647,True,True
+Diclofenac,Dyspepsia,4,74,0.05405405405405406,5.405405405405405,True,True
+Amoxicillin-clavulanate,Diarrhoea,4,77,0.05194805194805195,5.194805194805195,True,True
+Pantoprazole,Headache,2,44,0.045454545454545456,4.545454545454546,True,True
